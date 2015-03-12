@@ -1,0 +1,1 @@
+The last version tested on Unity 4.6 is v2.2
