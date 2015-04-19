@@ -2,6 +2,7 @@ As of v3.0:
 
 ```
 CardboardControl
+CardboardControl.PrintDebugCharts()
 ```
 ```
 CardboardControl.gaze
