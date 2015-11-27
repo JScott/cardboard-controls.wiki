@@ -1,9 +1,5 @@
-As of v3.0:
+As of v3.3:
 
-```
-CardboardControl
-CardboardControl.PrintDebugCharts()
-```
 ```
 CardboardControl.gaze
 CardboardControl.gaze.IsHeld()
@@ -18,8 +14,7 @@ CardboardControl.gaze.OnChange
 CardboardControl.trigger
 CardboardControl.trigger.SecondsHeld()
 CardboardControl.trigger.IsHeld()
-CardboardControl.trigger.SensorChart()
-CardboardControl.trigger.StateChart()
+CardboardControl.trigger.ResetMagnetState()
 CardboardControl.trigger.clickSpeedThreshold
 CardboardControl.trigger.OnUp
 CardboardControl.trigger.OnDown
