@@ -1,4 +1,4 @@
-As of v3.3:
+As of v3.4:
 
 ```
 CardboardControl.gaze
