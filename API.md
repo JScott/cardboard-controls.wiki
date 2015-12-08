@@ -4,11 +4,13 @@ As of v3.3:
 CardboardControl.gaze
 CardboardControl.gaze.IsHeld()
 CardboardControl.gaze.SecondsHeld()
+CardboardControl.gaze.PreviousObject()
 CardboardControl.gaze.Object()
 CardboardControl.gaze.Hit()
 CardboardControl.gaze.maxDistance
 CardboardControl.gaze.layerMask
 CardboardControl.gaze.OnChange
+CardboardControl.gaze.OnStare
 ```
 ```
 CardboardControl.trigger
