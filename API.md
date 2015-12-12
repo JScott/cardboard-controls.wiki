@@ -28,3 +28,12 @@ CardboardControl.box
 CardboardControl.box.IsTilted()
 CardboardControl.box.OnTilt
 ```
+```
+CardboardControl.pointer
+CardboardControl.pointer.Highlight(Color)
+CardboardControl.pointer.ClearHighlight()
+CardboardControl.pointer.Show()
+CardboardControl.pointer.Hide()
+CardboardControl.pointer.startHidden
+CardboardControl.pointer.fadeTime
+```
