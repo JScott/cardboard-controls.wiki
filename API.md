@@ -1,1 +1,1 @@
-The API is now documented [in the repository itself](https://github.com/JScott/cardboard-controls/blob/master/API.md).
+The API is now documented [in the repository itself](https://github.com/JScott/cardboard-controls/blob/master/Assets/CardboardControl/API.md).
